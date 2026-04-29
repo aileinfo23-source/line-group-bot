@@ -31,7 +31,6 @@ async function main() {
   auth.setCredentials(tokens);
 
   const sheets = google.sheets({ version: "v4", auth });
-  const drive = google.drive({ version: "v3", auth });
 
   console.log("スプレッドシートを作成中...");
 
